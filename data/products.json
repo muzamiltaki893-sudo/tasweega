@@ -1,0 +1,229 @@
+[
+  {
+    "id": "p1",
+    "category": "phones",
+    "store": {
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
+    },
+    "name": {
+      "ar": "سماعات لاسلكية بتصميم عصري",
+      "en": "Modern wireless earbuds"
+    },
+    "description": {
+      "ar": "سماعات بلوتوث بجودة صوت عالية وعلبة شحن، بطارية تدوم طويلًا.",
+      "en": "Bluetooth earbuds with high sound quality and a charging case."
+    },
+    "price": 49000,
+    "oldPrice": 70000,
+    "discount": 30,
+    "images": [
+      "assets/products/earbuds.jpg"
+    ],
+    "cities": {
+      "ar": [
+        "الخرطوم",
+        "أم درمان",
+        "بورتسودان",
+        "مدني"
+      ],
+      "en": [
+        "Khartoum",
+        "Omdurman",
+        "Port Sudan",
+        "Wad Madani"
+      ]
+    },
+    "colors": [
+      {
+        "name": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#111111"
+      },
+      {
+        "name": {
+          "ar": "أبيض",
+          "en": "White"
+        },
+        "hex": "#f1f1f1"
+      }
+    ],
+    "sizes": [],
+    "tags": {
+      "ar": [
+        "سماعة",
+        "ساعة",
+        "اكسسوار"
+      ],
+      "en": [
+        "gadget"
+      ]
+    }
+  },
+  {
+    "id": "p2",
+    "category": "phones",
+    "store": {
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
+    },
+    "name": {
+      "ar": "ساعة ذكية متعددة الوظائف",
+      "en": "Multi-function smart watch"
+    },
+    "description": {
+      "ar": "ساعة ذكية بشاشة ملونة لقياس النبض والخطوات وإشعارات الهاتف.",
+      "en": "Smart watch with color display, heart-rate, steps and notifications."
+    },
+    "price": 75000,
+    "oldPrice": 100000,
+    "discount": 25,
+    "images": [
+      "assets/products/watch.jpg"
+    ],
+    "cities": {
+      "ar": [
+        "الخرطوم",
+        "أم درمان",
+        "بورتسودان"
+      ],
+      "en": [
+        "Khartoum",
+        "Omdurman",
+        "Port Sudan"
+      ]
+    },
+    "colors": [
+      {
+        "name": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "hex": "#111111"
+      },
+      {
+        "name": {
+          "ar": "برتقالي",
+          "en": "Orange"
+        },
+        "hex": "#ff7a00"
+      }
+    ],
+    "sizes": [],
+    "tags": {
+      "ar": [
+        "سماعة",
+        "ساعة",
+        "اكسسوار"
+      ],
+      "en": [
+        "gadget"
+      ]
+    }
+  },
+  {
+    "id": "s1",
+    "type": "service",
+    "category": "digital",
+    "store": {
+      "ar": "تسويقة للحلول الرقمية",
+      "en": "Tasweega Digital"
+    },
+    "name": {
+      "ar": "تصميم وتطوير موقع إلكتروني",
+      "en": "Website design & development"
+    },
+    "description": {
+      "ar": "نصمم لك موقعًا احترافيًا متجاوبًا لعملك أو متجرك بهوية بصرية مميزة.",
+      "en": "A professional responsive website for your business or store."
+    },
+    "priceFrom": 150000,
+    "duration": {
+      "ar": "7 - 14 يومًا",
+      "en": "7 - 14 days"
+    },
+    "features": {
+      "ar": [
+        "تصميم متجاوب مع الجوال",
+        "لوحة بيانات سهلة",
+        "ربط واتساب",
+        "استضافة ودعم"
+      ],
+      "en": [
+        "Mobile-first design",
+        "Easy data panel",
+        "WhatsApp integration",
+        "Hosting & support"
+      ]
+    },
+    "tags": {
+      "ar": [
+        "موقع",
+        "ويب",
+        "برمجة",
+        "تصميم"
+      ],
+      "en": [
+        "web",
+        "website",
+        "development"
+      ]
+    },
+    "images": [
+      "assets/products/svc-web.jpg"
+    ]
+  },
+  {
+    "id": "s2",
+    "type": "service",
+    "category": "digital",
+    "store": {
+      "ar": "تسويقة للحلول الرقمية",
+      "en": "Tasweega Digital"
+    },
+    "name": {
+      "ar": "تصميم وتطوير تطبيق جوال",
+      "en": "Mobile app development"
+    },
+    "description": {
+      "ar": "نبني لك تطبيقًا لأندرويد وآيفون بتجربة استخدام سلسة.",
+      "en": "Android & iOS app with a smooth user experience."
+    },
+    "priceFrom": 400000,
+    "duration": {
+      "ar": "3 - 6 أسابيع",
+      "en": "3 - 6 weeks"
+    },
+    "features": {
+      "ar": [
+        "أندرويد وآيفون",
+        "تصميم واجهات",
+        "إشعارات",
+        "نشر على المتاجر"
+      ],
+      "en": [
+        "Android & iOS",
+        "UI design",
+        "Push notifications",
+        "Store publishing"
+      ]
+    },
+    "tags": {
+      "ar": [
+        "تطبيق",
+        "موبايل",
+        "اندرويد",
+        "برمجة"
+      ],
+      "en": [
+        "app",
+        "mobile"
+      ]
+    },
+    "images": [
+      "assets/products/svc-app.jpg"
+    ]
+  }
+]

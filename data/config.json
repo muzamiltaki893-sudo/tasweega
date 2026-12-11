@@ -1,0 +1,77 @@
+{
+  "storeName": {
+    "ar": "تسويقة",
+    "en": "Tasweega"
+  },
+  "whatsapp": "249905899265",
+  "currency": {
+    "ar": "جس",
+    "en": "SDG"
+  },
+  "defaultLang": "ar",
+  "banners": [
+    {
+      "title": {
+        "ar": "تسوق بذكاء ..",
+        "en": "Shop smart .."
+      },
+      "highlight": {
+        "ar": "واكتشف الأفضل",
+        "en": "and discover the best"
+      },
+      "sub": {
+        "ar": "من كبرى الشركات والمتاجر السودانية",
+        "en": "From top Sudanese brands and stores"
+      },
+      "button": {
+        "ar": "تسوق الآن",
+        "en": "Shop now"
+      },
+      "category": "all",
+      "image": "assets/banners/b1.jpg"
+    },
+    {
+      "title": {
+        "ar": "عروض الأجهزة",
+        "en": "Device deals"
+      },
+      "highlight": {
+        "ar": "خصومات حتى 30%",
+        "en": "Up to 30% off"
+      },
+      "sub": {
+        "ar": "هواتف وإلكترونيات بأفضل الأسعار",
+        "en": "Phones & electronics at best prices"
+      },
+      "button": {
+        "ar": "شاهد العروض",
+        "en": "See deals"
+      },
+      "category": "phones",
+      "image": "assets/banners/b2.jpg"
+    },
+    {
+      "title": {
+        "ar": "اطلب بسهولة",
+        "en": "Order easily"
+      },
+      "highlight": {
+        "ar": "عبر الواتساب",
+        "en": "via WhatsApp"
+      },
+      "sub": {
+        "ar": "اختر منتجاتك وأرسل طلبك مباشرة للمتجر",
+        "en": "Pick products and send your order directly"
+      },
+      "button": {
+        "ar": "ابدأ الآن",
+        "en": "Start now"
+      },
+      "category": "all",
+      "image": "assets/banners/b3.jpg"
+    }
+  ],
+  "autoDiscountBanners": true,
+  "autoDiscountMin": 25,
+  "autoDiscountMax": 3
+}

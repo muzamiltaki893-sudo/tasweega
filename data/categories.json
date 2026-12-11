@@ -1,0 +1,51 @@
+[
+  {
+    "id": "digital",
+    "icon": "headset",
+    "name": {
+      "ar": "خدمات رقمية",
+      "en": "Digital services"
+    },
+    "service": true
+  },
+  {
+    "id": "clothes",
+    "icon": "shirt",
+    "name": {
+      "ar": "ملابس",
+      "en": "Clothing"
+    }
+  },
+  {
+    "id": "misc",
+    "icon": "bag",
+    "name": {
+      "ar": "أجهزة متنوعة",
+      "en": "Misc. devices"
+    }
+  },
+  {
+    "id": "phones",
+    "icon": "device",
+    "name": {
+      "ar": "هواتف وإلكترونيات",
+      "en": "Phones & electronics"
+    }
+  },
+  {
+    "id": "appliances",
+    "icon": "zap",
+    "name": {
+      "ar": "أجهزة كهربائية",
+      "en": "Appliances"
+    }
+  },
+  {
+    "id": "all",
+    "icon": "grid",
+    "name": {
+      "ar": "جميع الأقسام",
+      "en": "All categories"
+    }
+  }
+]
