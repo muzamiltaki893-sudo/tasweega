@@ -7,59 +7,50 @@
       "en": "Tech Store"
     },
     "name": {
-      "ar": "سماعات لاسلكية بتصميم عصري",
-      "en": "Modern wireless earbuds"
+      "ar": "هاتف شبيه Samsung S26 Ultra",
+      "en": "Samsung S26 Ultra Style Phone"
     },
     "description": {
-      "ar": "سماعات بلوتوث بجودة صوت عالية وعلبة شحن، بطارية تدوم طويلًا.",
-      "en": "Bluetooth earbuds with high sound quality and a charging case."
+      "ar": "هاتف بتصميم مشابه لجهاز Samsung S26 Ultra، يدعم المكالمات والإنترنت عبر Wi-Fi وشريحتي اتصال.",
+      "en": "A phone with a design similar to Samsung S26 Ultra, supporting calls, Wi-Fi and dual SIM."
     },
-    "price": 49000,
-    "oldPrice": 70000,
-    "discount": 30,
+    "price": 780000,
+    "oldPrice": null,
+    "discount": 0,
     "images": [
-      "assets/products/earbuds.jpg"
+      "assets/products/samsung-s26-clone.jpg"
     ],
     "cities": {
+      "ar": ["عطبرة", "بورتسودان", "أم درمان", "ربك", "كوستي", "كسلا"],
+      "en": ["Atbara", "Port Sudan", "Omdurman", "Rabak", "Kosti", "Kassala"]
+    },
+    "colors": [],
+    "sizes": [],
+    "specifications": {
       "ar": [
-        "الخرطوم",
-        "أم درمان",
-        "بورتسودان",
-        "مدني"
+        "ذاكرة معلنة 1TB غير حقيقية",
+        "رام معلنة 12GB غير حقيقية",
+        "كاميرا 20MP حسب الإعلان",
+        "ثلاث كاميرات خلفية",
+        "كاميرا أمامية",
+        "دعم شريحتي اتصال",
+        "دعم ذاكرة خارجية حتى 256GB",
+        "دعم مكالمات وWi-Fi"
       ],
       "en": [
-        "Khartoum",
-        "Omdurman",
-        "Port Sudan",
-        "Wad Madani"
+        "Advertised 1TB storage (not genuine)",
+        "Advertised 12GB RAM (not genuine)",
+        "20MP camera according to seller",
+        "Triple rear cameras",
+        "Front camera",
+        "Dual SIM",
+        "External storage up to 256GB",
+        "Calls and Wi-Fi support"
       ]
     },
-    "colors": [
-      {
-        "name": {
-          "ar": "أسود",
-          "en": "Black"
-        },
-        "hex": "#111111"
-      },
-      {
-        "name": {
-          "ar": "أبيض",
-          "en": "White"
-        },
-        "hex": "#f1f1f1"
-      }
-    ],
-    "sizes": [],
     "tags": {
-      "ar": [
-        "سماعة",
-        "ساعة",
-        "اكسسوار"
-      ],
-      "en": [
-        "gadget"
-      ]
+      "ar": ["سامسونج", "هاتف", "S26 Ultra", "هواتف"],
+      "en": ["Samsung", "Phone", "S26 Ultra"]
     }
   },
   {
@@ -70,160 +61,570 @@
       "en": "Tech Store"
     },
     "name": {
-      "ar": "ساعة ذكية متعددة الوظائف",
-      "en": "Multi-function smart watch"
+      "ar": "هاتف MC X9C",
+      "en": "MC X9C Smartphone"
     },
     "description": {
-      "ar": "ساعة ذكية بشاشة ملونة لقياس النبض والخطوات وإشعارات الهاتف.",
-      "en": "Smart watch with color display, heart-rate, steps and notifications."
+      "ar": "هاتف بتصميم مشابه لـ HONOR X9C، بشاشة كبيرة وبصمة جانبية ودعم تطبيقات أندرويد.",
+      "en": "A phone with a design similar to HONOR X9C, featuring a large display and side fingerprint sensor."
     },
-    "price": 75000,
-    "oldPrice": 100000,
-    "discount": 25,
+    "price": 780000,
+    "oldPrice": null,
+    "discount": 0,
     "images": [
-      "assets/products/watch.jpg"
+      "assets/products/mc-x9c.jpg"
     ],
     "cities": {
+      "ar": ["عطبرة", "بورتسودان", "أم درمان", "ربك", "كوستي", "كسلا", "القضارف"],
+      "en": ["Atbara", "Port Sudan", "Omdurman", "Rabak", "Kosti", "Kassala", "Gedaref"]
+    },
+    "colors": [],
+    "sizes": [],
+    "specifications": {
       "ar": [
-        "الخرطوم",
-        "أم درمان",
-        "بورتسودان"
+        "شاشة 6.9 بوصة",
+        "ذاكرة معلنة 256GB غير حقيقية",
+        "رام معلنة 8GB غير حقيقية",
+        "بصمة جانبية",
+        "يدعم تطبيقات أندرويد",
+        "يشمل سماعة وشاحن وجراب"
       ],
       "en": [
-        "Khartoum",
-        "Omdurman",
-        "Port Sudan"
+        "6.9-inch display",
+        "Advertised 256GB storage (not genuine)",
+        "Advertised 8GB RAM (not genuine)",
+        "Side fingerprint sensor",
+        "Android applications support",
+        "Earphones, charger and case included"
       ]
     },
-    "colors": [
-      {
-        "name": {
-          "ar": "أسود",
-          "en": "Black"
-        },
-        "hex": "#111111"
-      },
-      {
-        "name": {
-          "ar": "برتقالي",
-          "en": "Orange"
-        },
-        "hex": "#ff7a00"
-      }
-    ],
-    "sizes": [],
     "tags": {
-      "ar": [
-        "سماعة",
-        "ساعة",
-        "اكسسوار"
-      ],
-      "en": [
-        "gadget"
-      ]
+      "ar": ["MC X9C", "HONOR", "هاتف", "أندرويد"],
+      "en": ["MC X9C", "HONOR", "Android"]
     }
   },
   {
-    "id": "s1",
-    "type": "service",
-    "category": "digital",
+    "id": "p3",
+    "category": "phones",
     "store": {
-      "ar": "تسويقة للحلول الرقمية",
-      "en": "Tasweega Digital"
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
     },
     "name": {
-      "ar": "تصميم وتطوير موقع إلكتروني",
-      "en": "Website design & development"
+      "ar": "هاتف شبيه iPhone 17 Pro Max",
+      "en": "iPhone 17 Pro Max Style Phone"
     },
     "description": {
-      "ar": "نصمم لك موقعًا احترافيًا متجاوبًا لعملك أو متجرك بهوية بصرية مميزة.",
-      "en": "A professional responsive website for your business or store."
+      "ar": "هاتف بتصميم مشابه للآيفون 17 برو ماكس وواجهة شبيهة بنظام iOS مبنية على أندرويد.",
+      "en": "A phone with an iPhone 17 Pro Max-like design and an Android-based iOS-style interface."
     },
-    "priceFrom": 150000,
-    "duration": {
-      "ar": "7 - 14 يومًا",
-      "en": "7 - 14 days"
+    "price": 780000,
+    "oldPrice": null,
+    "discount": 0,
+    "images": [
+      "assets/products/iphone-17-pro-max.jpg"
+    ],
+    "cities": {
+      "ar": ["بورتسودان", "عطبرة", "أم درمان", "ربك", "كوستي", "كسلا", "القضارف"],
+      "en": ["Port Sudan", "Atbara", "Omdurman", "Rabak", "Kosti", "Kassala", "Gedaref"]
     },
-    "features": {
+    "colors": [
+      {
+        "name": {"ar": "فضي", "en": "Silver"},
+        "hex": "#C0C0C0"
+      }
+    ],
+    "sizes": [],
+    "specifications": {
       "ar": [
-        "تصميم متجاوب مع الجوال",
-        "لوحة بيانات سهلة",
-        "ربط واتساب",
-        "استضافة ودعم"
+        "ذاكرة معلنة 1TB غير حقيقية",
+        "رام معلنة 12GB غير حقيقية",
+        "واجهة شبيهة بنظام iOS",
+        "يعمل بنظام أندرويد",
+        "ميزة التعرف على الوجه حسب الإعلان",
+        "شاحن Type-C"
       ],
       "en": [
-        "Mobile-first design",
-        "Easy data panel",
-        "WhatsApp integration",
-        "Hosting & support"
+        "Advertised 1TB storage (not genuine)",
+        "Advertised 12GB RAM (not genuine)",
+        "iOS-style interface",
+        "Android operating system",
+        "Face recognition according to seller",
+        "Type-C charger"
       ]
     },
     "tags": {
-      "ar": [
-        "موقع",
-        "ويب",
-        "برمجة",
-        "تصميم"
-      ],
-      "en": [
-        "web",
-        "website",
-        "development"
-      ]
-    },
-    "images": [
-      "assets/products/svc-web.jpg"
-    ]
+      "ar": ["آيفون", "iPhone 17", "هاتف", "أبل"],
+      "en": ["iPhone", "Apple", "Smartphone"]
+    }
   },
   {
-    "id": "s2",
-    "type": "service",
-    "category": "digital",
+    "id": "p4",
+    "category": "phones",
     "store": {
-      "ar": "تسويقة للحلول الرقمية",
-      "en": "Tasweega Digital"
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
     },
     "name": {
-      "ar": "تصميم وتطوير تطبيق جوال",
-      "en": "Mobile app development"
+      "ar": "هاتف W&O S26 Ultra 5G",
+      "en": "W&O S26 Ultra 5G"
     },
     "description": {
-      "ar": "نبني لك تطبيقًا لأندرويد وآيفون بتجربة استخدام سلسة.",
-      "en": "Android & iOS app with a smooth user experience."
+      "ar": "هاتف بشاشة 6.9 بوصة ودعم شبكات الجيل الخامس وبطارية 5000mAh.",
+      "en": "A smartphone featuring a 6.9-inch display, 5G connectivity and a 5000mAh battery."
     },
-    "priceFrom": 400000,
-    "duration": {
-      "ar": "3 - 6 أسابيع",
-      "en": "3 - 6 weeks"
+    "price": 1100000,
+    "oldPrice": null,
+    "discount": 0,
+    "images": [
+      "assets/products/wo-s26-ultra.jpg"
+    ],
+    "cities": {
+      "ar": ["عطبرة", "بورتسودان", "أم درمان"],
+      "en": ["Atbara", "Port Sudan", "Omdurman"]
     },
-    "features": {
+    "colors": [],
+    "sizes": [],
+    "specifications": {
       "ar": [
-        "أندرويد وآيفون",
-        "تصميم واجهات",
-        "إشعارات",
-        "نشر على المتاجر"
+        "ذاكرة داخلية 256GB حسب الإعلان",
+        "رام معلنة 12GB غير حقيقية",
+        "شاشة 6.9 بوصة HD+",
+        "كاميرا 13MP + 30MP",
+        "بطارية 5000mAh",
+        "Android 15 حسب الإعلان",
+        "دعم شبكات 5G",
+        "دعم التطبيقات البنكية"
       ],
       "en": [
-        "Android & iOS",
-        "UI design",
-        "Push notifications",
-        "Store publishing"
+        "256GB advertised storage",
+        "Advertised 12GB RAM (not genuine)",
+        "6.9-inch HD+ display",
+        "13MP + 30MP cameras",
+        "5000mAh battery",
+        "Android 15 according to seller",
+        "5G support",
+        "Banking applications support"
       ]
     },
     "tags": {
+      "ar": ["W&O", "S26 Ultra", "5G", "هواتف"],
+      "en": ["W&O", "S26 Ultra", "5G"]
+    }
+  },
+  {
+    "id": "p5",
+    "category": "phones",
+    "store": {
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
+    },
+    "name": {
+      "ar": "هاتف HOTWAV X26 Ultra",
+      "en": "HOTWAV X26 Ultra"
+    },
+    "description": {
+      "ar": "هاتف بشاشة 120Hz وبطارية 5160mAh ونظام Android 16 مع خيارات تخزين متعددة.",
+      "en": "A smartphone featuring a 120Hz display, 5160mAh battery and Android 16."
+    },
+    "price": 1800,
+    "oldPrice": null,
+    "discount": 0,
+    "images": [
+      "assets/products/hotwav-x26-ultra.jpg"
+    ],
+    "cities": {
+      "ar": ["عطبرة", "بورتسودان", "أم درمان"],
+      "en": ["Atbara", "Port Sudan", "Omdurman"]
+    },
+    "colors": [
+      {"name": {"ar": "أحمر", "en": "Red"}, "hex": "#e53935"},
+      {"name": {"ar": "أسود", "en": "Black"}, "hex": "#111111"},
+      {"name": {"ar": "أبيض", "en": "White"}, "hex": "#ffffff"},
+      {"name": {"ar": "برتقالي", "en": "Orange"}, "hex": "#ff7a00"}
+    ],
+    "sizes": ["128GB", "256GB"],
+    "variants": [
+      {"storage": "128GB", "price": 1800},
+      {"storage": "256GB", "price": 1950}
+    ],
+    "specifications": {
       "ar": [
-        "تطبيق",
-        "موبايل",
-        "اندرويد",
-        "برمجة"
+        "شاشة 6.75 بوصة",
+        "معدل تحديث 120Hz",
+        "كاميرا 50MP + 16MP",
+        "رام معلنة 16GB حسب الإعلان",
+        "بطارية 5160mAh",
+        "Android 16 حسب الإعلان",
+        "بصمة جانبية",
+        "Wi-Fi 6"
       ],
       "en": [
-        "app",
-        "mobile"
+        "6.75-inch display",
+        "120Hz refresh rate",
+        "50MP + 16MP cameras",
+        "Advertised 16GB RAM",
+        "5160mAh battery",
+        "Android 16 according to seller",
+        "Side fingerprint sensor",
+        "Wi-Fi 6"
       ]
     },
+    "tags": {
+      "ar": ["HOTWAV", "X26 Ultra", "هواتف", "أندرويد"],
+      "en": ["HOTWAV", "X26 Ultra", "Android"]
+    }
+  },
+  {
+    "id": "p6",
+    "category": "phones",
+    "store": {
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
+    },
+    "name": {
+      "ar": "هاتف HOTWAV A18 Pro Max",
+      "en": "HOTWAV A18 Pro Max"
+    },
+    "description": {
+      "ar": "هاتف بشاشة 120Hz وبطارية 5160mAh وكاميرا 48MP ونظام Android 16.",
+      "en": "A smartphone featuring a 120Hz display, 5160mAh battery and 48MP camera."
+    },
+    "price": 1750,
+    "oldPrice": null,
+    "discount": 0,
     "images": [
-      "assets/products/svc-app.jpg"
-    ]
+      "assets/products/hotwav-a18-pro-max.jpg"
+    ],
+    "cities": {
+      "ar": ["عطبرة", "بورتسودان", "أم درمان", "ربك", "كوستي", "القضارف"],
+      "en": ["Atbara", "Port Sudan", "Omdurman", "Rabak", "Kosti", "Gedaref"]
+    },
+    "colors": [],
+    "sizes": ["128GB", "256GB"],
+    "variants": [
+      {"storage": "128GB", "price": 1750},
+      {"storage": "256GB", "price": 1950}
+    ],
+    "specifications": {
+      "ar": [
+        "شاشة 6.65 بوصة",
+        "معدل تحديث 120Hz",
+        "رام فعلية 4GB حسب الإعلان قابلة للتوسعة برمجياً إلى 16GB",
+        "ذاكرة 128GB أو 256GB",
+        "كاميرا 48MP",
+        "بطارية 5160mAh",
+        "Android 16 حسب الإعلان",
+        "4G وNFC وWi-Fi 6",
+        "Bluetooth 5.4",
+        "بصمة وميزة Face ID حسب الإعلان",
+        "ضمان الوكيل حسب الإعلان"
+      ],
+      "en": [
+        "6.65-inch display",
+        "120Hz refresh rate",
+        "4GB RAM according to seller, expandable virtually to 16GB",
+        "128GB or 256GB storage",
+        "48MP camera",
+        "5160mAh battery",
+        "Android 16 according to seller",
+        "4G, NFC and Wi-Fi 6",
+        "Bluetooth 5.4",
+        "Fingerprint and Face ID according to seller",
+        "Agent warranty according to seller"
+      ]
+    },
+    "tags": {
+      "ar": ["HOTWAV", "A18 Pro Max", "هواتف", "4G"],
+      "en": ["HOTWAV", "A18 Pro Max", "Smartphone"]
+    }
+  },
+  {
+    "id": "p7",
+    "category": "electronics",
+    "store": {
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
+    },
+    "name": {
+      "ar": "هاتف ثابت SQ Mobile LS 930",
+      "en": "SQ Mobile LS 930 Fixed Wireless Phone"
+    },
+    "description": {
+      "ar": "هاتف ثابت يعمل بشريحتي اتصال، مناسب للمنازل والمكاتب والمحلات.",
+      "en": "A dual-SIM wireless landline phone suitable for homes and offices."
+    },
+    "price": 550000,
+    "oldPrice": null,
+    "discount": 0,
+    "images": [
+      "assets/products/sq-ls-930.jpg"
+    ],
+    "cities": {
+      "ar": ["عطبرة", "بورتسودان", "أم درمان", "كسلا", "ربك", "كوستي"],
+      "en": ["Atbara", "Port Sudan", "Omdurman", "Kassala", "Rabak", "Kosti"]
+    },
+    "colors": [],
+    "sizes": [],
+    "specifications": {
+      "ar": [
+        "دعم شريحتي SIM",
+        "شاشة LCD بإضاءة واضحة",
+        "مكبر صوت وميزة Hands-Free",
+        "إظهار رقم المتصل",
+        "إرسال واستقبال الرسائل SMS",
+        "راديو FM",
+        "دفتر أرقام",
+        "منبه وساعة",
+        "هوائي خارجي",
+        "أزرار كبيرة"
+      ],
+      "en": [
+        "Dual SIM support",
+        "LCD display",
+        "Speaker and Hands-Free",
+        "Caller ID",
+        "SMS sending and receiving",
+        "FM radio",
+        "Phonebook",
+        "Alarm and clock",
+        "External antenna",
+        "Large buttons"
+      ]
+    },
+    "tags": {
+      "ar": ["هاتف ثابت", "SQ Mobile", "مكتب", "منزل"],
+      "en": ["Landline", "SQ Mobile", "Office"]
+    }
+  },
+  {
+    "id": "p8",
+    "category": "electronics",
+    "store": {
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
+    },
+    "name": {
+      "ar": "تابلت Telzeal P106",
+      "en": "Telzeal P106 Tablet"
+    },
+    "description": {
+      "ar": "تابلت بشاشة 10.1 بوصة وبطارية 10000mAh مع مجموعة ملحقات تشمل لوحة مفاتيح وماوس وقلم.",
+      "en": "A 10.1-inch tablet with a 10000mAh battery and keyboard, mouse and stylus accessories."
+    },
+    "price": 1200000,
+    "oldPrice": null,
+    "discount": 0,
+    "images": [
+      "assets/products/telzeal-p106.jpg"
+    ],
+    "cities": {
+      "ar": ["عطبرة", "بورتسودان", "أم درمان"],
+      "en": ["Atbara", "Port Sudan", "Omdurman"]
+    },
+    "colors": [],
+    "sizes": [],
+    "specifications": {
+      "ar": [
+        "شاشة 10.1 بوصة",
+        "Android 15 حسب الإعلان",
+        "بطارية 10000mAh",
+        "دعم 5G حسب الإعلان",
+        "دعم شريحتي اتصال",
+        "كاميرا خلفية 20MP",
+        "كاميرا أمامية 8MP",
+        "معالج رباعي النواة حسب الإعلان",
+        "ذاكرة معلنة 512GB غير حقيقية",
+        "رام معلنة 12GB غير حقيقية",
+        "جراب وكيبورد وقلم وماوس وشاحن ووصلة OTG"
+      ],
+      "en": [
+        "10.1-inch display",
+        "Android 15 according to seller",
+        "10000mAh battery",
+        "5G support according to seller",
+        "Dual SIM",
+        "20MP rear camera",
+        "8MP front camera",
+        "Quad-core processor according to seller",
+        "Advertised 512GB storage (not genuine)",
+        "Advertised 12GB RAM (not genuine)",
+        "Case, keyboard, stylus, mouse, charger and OTG cable"
+      ]
+    },
+    "tags": {
+      "ar": ["Telzeal", "P106", "تابلت", "كمبيوتر لوحي"],
+      "en": ["Telzeal", "Tablet", "P106"]
+    }
+  },
+  {
+    "id": "p9",
+    "category": "electronics",
+    "store": {
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
+    },
+    "name": {
+      "ar": "تابلت HOTWAV PAD 17 PRO",
+      "en": "HOTWAV PAD 17 PRO Tablet"
+    },
+    "description": {
+      "ar": "تابلت بشاشة 10.1 بوصة ومعدل تحديث 120Hz مع كيبورد وماوس وقلم ذكي.",
+      "en": "A 10.1-inch tablet with a 120Hz display, keyboard, mouse and stylus."
+    },
+    "price": 1700,
+    "oldPrice": null,
+    "discount": 0,
+    "images": [
+      "assets/products/hotwav-pad-17-pro.jpg"
+    ],
+    "cities": {
+      "ar": ["عطبرة", "بورتسودان", "أم درمان", "ربك", "كوستي"],
+      "en": ["Atbara", "Port Sudan", "Omdurman", "Rabak", "Kosti"]
+    },
+    "colors": [],
+    "sizes": [],
+    "specifications": {
+      "ar": [
+        "شاشة 10.1 بوصة",
+        "معدل تحديث 120Hz حسب الإعلان",
+        "رام 4GB + 8GB افتراضية حسب الإعلان",
+        "ذاكرة 128GB",
+        "إمكانية زيادة الذاكرة حتى 256GB",
+        "Android 16 حسب الإعلان",
+        "دعم 4G وشريحتي اتصال",
+        "كاميرا 13MP",
+        "كيبورد وماوس وقلم هدية",
+        "ضمان الوكيل حسب الإعلان"
+      ],
+      "en": [
+        "10.1-inch display",
+        "120Hz refresh rate according to seller",
+        "4GB RAM + 8GB virtual RAM according to seller",
+        "128GB storage",
+        "Expandable storage up to 256GB",
+        "Android 16 according to seller",
+        "4G and dual SIM",
+        "13MP camera",
+        "Keyboard, mouse and stylus included",
+        "Agent warranty according to seller"
+      ]
+    },
+    "tags": {
+      "ar": ["HOTWAV", "PAD 17 PRO", "تابلت", "أجهزة لوحية"],
+      "en": ["HOTWAV", "Tablet", "PAD 17 PRO"]
+    }
+  },
+  {
+    "id": "p10",
+    "category": "electronics",
+    "store": {
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
+    },
+    "name": {
+      "ar": "كاميرا مراقبة GEEK SPACE بعدستين",
+      "en": "GEEK SPACE Dual Lens Security Camera"
+    },
+    "description": {
+      "ar": "كاميرا مراقبة بعدستين تعمل بالطاقة الشمسية حسب الإعلان، مع رؤية ليلية ومتابعة عبر الهاتف ومقاومة للماء والغبار.",
+      "en": "A dual-lens security camera advertised with solar power, night vision, mobile monitoring and weather resistance."
+    },
+    "price": 950000,
+    "oldPrice": null,
+    "discount": 0,
+    "images": [
+      "assets/products/geek-space-camera.jpg"
+    ],
+    "cities": {
+      "ar": ["عطبرة", "بورتسودان", "أم درمان", "ربك", "كوستي", "كسلا"],
+      "en": ["Atbara", "Port Sudan", "Omdurman", "Rabak", "Kosti", "Kassala"]
+    },
+    "colors": [],
+    "sizes": [],
+    "specifications": {
+      "ar": [
+        "عدستان",
+        "دوران وتغطية 360 درجة حسب الإعلان",
+        "طاقة شمسية",
+        "بطارية قابلة للشحن",
+        "كشف الحركة",
+        "رؤية ليلية ملونة",
+        "مقاومة الماء والغبار IP66 حسب الإعلان",
+        "متابعة عبر الهاتف",
+        "اتصال eSIM حسب الإعلان",
+        "تنبيهات صوتية"
+      ],
+      "en": [
+        "Dual lenses",
+        "360-degree coverage according to seller",
+        "Solar powered",
+        "Rechargeable battery",
+        "Motion detection",
+        "Color night vision",
+        "IP66 water and dust resistance according to seller",
+        "Mobile monitoring",
+        "eSIM connectivity according to seller",
+        "Audio alerts"
+      ]
+    },
+    "tags": {
+      "ar": ["كاميرا مراقبة", "GEEK SPACE", "طاقة شمسية", "أمان"],
+      "en": ["Security Camera", "Solar Camera", "GEEK SPACE"]
+    }
+  },
+  {
+    "id": "p11",
+    "category": "electronics",
+    "store": {
+      "ar": "متجر التقنية",
+      "en": "Tech Store"
+    },
+    "name": {
+      "ar": "كاميرا مراقبة WiFi Panorama",
+      "en": "WiFi Panorama Security Camera"
+    },
+    "description": {
+      "ar": "كاميرا مراقبة واسعة الزاوية تسمح بمتابعة المنزل أو المكتب أو المحل مباشرة من الهاتف.",
+      "en": "A wide-angle security camera for monitoring homes, offices and shops from a smartphone."
+    },
+    "price": 250000,
+    "oldPrice": null,
+    "discount": 0,
+    "images": [
+      "assets/products/wifi-panorama-camera.jpg"
+    ],
+    "cities": {
+      "ar": ["عطبرة", "بورتسودان", "أم درمان", "كسلا"],
+      "en": ["Atbara", "Port Sudan", "Omdurman", "Kassala"]
+    },
+    "colors": [],
+    "sizes": [],
+    "specifications": {
+      "ar": [
+        "تصوير بزاوية واسعة",
+        "اتصال Wi-Fi",
+        "متابعة مباشرة عبر الهاتف",
+        "تسجيل الفيديو ومراجعته",
+        "رؤية ليلية",
+        "كشف الحركة والتنبيهات",
+        "صوت ثنائي الاتجاه في الموديلات الداعمة",
+        "سهولة التركيب والاستخدام"
+      ],
+      "en": [
+        "Wide-angle recording",
+        "Wi-Fi connectivity",
+        "Live mobile monitoring",
+        "Video recording and playback",
+        "Night vision",
+        "Motion detection and alerts",
+        "Two-way audio on supported models",
+        "Easy installation and use"
+      ]
+    },
+    "tags": {
+      "ar": ["كاميرا", "مراقبة", "WiFi", "حماية"],
+      "en": ["Camera", "Security", "WiFi", "Surveillance"]
+    }
   }
-]
+      ]
